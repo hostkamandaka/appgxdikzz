@@ -1,0 +1,12 @@
+nama: Quiz Meme - Gx Dikzz
+versi: 1.0
+kategori: Game
+update: 2026-11-28
+minimal: 8.0
+playstore: 
+
+deskripsi: Ini adalah Game Quiz Meme buatan Gx Dikzz, gamenya seru loh silahkan cobain sekarang juga
+
+
+baru: Yang terbaru adalah penambahan babak yang menantang 
+
