@@ -9,5 +9,5 @@ window.CONFIG = {
   // URL Firebase Realtime Database supaya rating terlihat semua orang.
   // Misal: "https://nama-proyek-default-rtdb.asia-southeast1.firebasedatabase.app"
   // Kalau kosong, rating hanya tersimpan di HP pengunjung itu sendiri.
-  ratingUrl: ""
+  ratingUrl: "https://app-gx-dikzz-default-rtdb.asia-southeast1.firebasedatabase.app/"
 };
