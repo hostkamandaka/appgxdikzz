@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gx Dikzz App</title>
+  <meta name="description" content="Aplikasi Android buatan Gx Dikzz. Unduh file APK langsung.">
+  <!-- Pratinjau link (WhatsApp, Telegram, dll). Ganti USERNAME dan NAMA-REPO di og:image dengan punyamu. Wajib alamat lengkap. -->
+  <meta property="og:title" content="Gx Dikzz App">
+  <meta property="og:description" content="Aplikasi Android buatan Gx Dikzz. Unduh file APK langsung.">
+  <meta property="og:image" content="https://USERNAME.github.io/NAMA-REPO/Assets/icon.png">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#01875f">
+  <link rel="icon" href="Assets/icon.png">
+  <link rel="apple-touch-icon" href="Assets/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="bar">
+    <div class="wrap bar-isi">
+      <a class="merek" href="#">
+        <span class="merek-ikon" id="ikonToko">G</span>
+        <span id="namaToko">Gx Dikzz App</span>
+      </a>
+      <input id="cari" class="cari" type="search" placeholder="Cari aplikasi" aria-label="Cari aplikasi" autocomplete="off">
+    </div>
+  </header>
+
+  <main class="wrap" id="isi">
+    <p class="status">Memuat daftar aplikasi...</p>
+  </main>
+
+  <footer class="wrap kaki">Dibuat dan dirawat oleh Gx Dikzz.</footer>
+
+  <dialog id="zoom" class="zoom">
+    <img id="zoomGambar" alt="Screenshot diperbesar">
+    <form method="dialog"><button class="tutup">Tutup</button></form>
+  </dialog>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
