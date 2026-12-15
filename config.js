@@ -2,8 +2,8 @@
 window.CONFIG = {
   // Kosongkan kalau web ini di-hosting di GitHub Pages pada repo yang sama
   // dengan folder APK. Alamatnya akan terbaca otomatis.
-  owner: "",          // username GitHub
-  repo: "",           // nama repo
+  owner: "hostkamandaka",          // username GitHub
+  repo: "appgxdikzz",           // nama repo
   branch: "main",
 
   // URL Firebase Realtime Database supaya rating terlihat semua orang.
