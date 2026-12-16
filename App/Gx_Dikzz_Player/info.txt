@@ -1,0 +1,12 @@
+nama: Gx Dikzz Player - YouTube tanpa iklan 
+versi: 2.0 GxDikzzDev
+kategori: Pemutar Video
+update: 2026-12-13
+minimal: 8.0
+playstore: 
+
+deskripsi: Aplikasi YouTube tanpa iklan dari Gx Dikzz bernama Gx Dikzz Player.
+
+
+baru: Penyesuaian aplikasi
+
